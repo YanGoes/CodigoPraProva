@@ -1,30 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+    android:id="@+id/mainContainer"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
+    android:padding="24dp"
     tools:context=".MainActivity">
 
     <TextView
         android:id="@+id/textTitle"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Minhas Tarefas"
+        android:text="@string/minhas_tarefas"
         android:textSize="28sp"
-        android:textStyle="bold"
-        />
+        android:textStyle="bold" />
 
     <TextView
         android:id="@+id/textSubtitle"
-        android:layout_width="wrap_content"
-        android:layout_marginTop="4dp"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Organize suas tarefas do dia"
-        android:textSize="16dp"
-        />
+        android:layout_marginTop="4dp"
+        android:text="@string/organize_suas_tarefas_do_dia"
+        android:textSize="16sp" />
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerTasks"
@@ -32,12 +30,12 @@
         android:layout_height="0dp"
         android:layout_marginTop="24dp"
         android:layout_weight="1"
-        tools:listitem="@layout/item_task"
-        />
+        tools:listitem="@layout/item_task" />
 
     <Button
+        android:id="@+id/buttonAddTask"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/adicionar_tarefa"
+        android:text="@string/adicionar_tarefa" />
 
 </LinearLayout>
